@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Account Access | Karmala Agro Export</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-body">
+  <a class="auth-back" href="index.html">← Back to website</a>
+
+  <main class="auth-layout">
+    <section class="auth-story">
+      <a class="brand" href="index.html">
+        <img src="assets/karmala-logo.jpeg" alt="Karmala Agro logo">
+        <span>KARMALA <b>AGRO EXPORT</b></span>
+      </a>
+
+      <div class="auth-story-copy">
+        <div class="eyebrow light">
+          <span class="live-dot"></span>
+          YOUR NEXT CHAPTER STARTS HERE
+        </div>
+
+        <h1>Better connections.<br><span>Better opportunities.</span></h1>
+
+        <p>
+          A dedicated space for farmers and business vendors to connect
+          with the Karmala Agro Export network.
+        </p>
+
+        <div class="story-points">
+          <span>✓ Account form preview</span>
+          <span>✓ Separate role dashboards</span>
+          <span>✓ Built for growing partnerships</span>
+        </div>
+      </div>
+
+      <div class="auth-bottom">
+        <img src="assets/karmala-logo.jpeg" alt="">
+        <span>From Karmala, with ambition.</span>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card">
+
+        <div class="auth-heading">
+          <div class="eyebrow">WELCOME TO KARMALA</div>
+          <h2 id="formTitle">Create your account</h2>
+          <p id="formSubtitle">
+            Choose a role and use sample details to preview the signup form.
+          </p>
+        </div>
+
+        <div class="mode-switch">
+          <button type="button" class="mode-btn active" id="signupTab">
+            Sign up
+          </button>
+          <button type="button" class="mode-btn" id="loginTab">
+            Log in
+          </button>
+        </div>
+
+        <div class="role-picker">
+          <button type="button" class="role-choice selected" data-role="farmer">
+            <span class="role-emoji">🌱</span>
+            <span>
+              <b>Farmer</b>
+              <small>Grower / producer</small>
+            </span>
+            <i>✓</i>
+          </button>
+
+          <button type="button" class="role-choice" data-role="vendor">
+            <span class="role-emoji">🌍</span>
+            <span>
+              <b>Business Vendor</b>
+              <small>Buyer / business</small>
+            </span>
+            <i>✓</i>
+          </button>
+        </div>
+
+        <!-- Signup and login details -->
+        <form id="authForm">
+
+          <div id="signupFields">
+
+            <label for="name">Full name *</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="Enter your full name"
+              required
+            >
+
+            <!-- Country selector -->
+            <label for="phoneCountry">Country *</label>
+            <select id="phoneCountry" name="phoneCountry" required>
+              <option value="IN">India (+91)</option>
+              <option value="US">United States (+1)</option>
+              <option value="GB">United Kingdom (+44)</option>
+              <option value="AE">United Arab Emirates (+971)</option>
+            </select>
+
+            <!-- Mobile number -->
+            <label for="mobile">Mobile number *</label>
+            <input
+              type="tel"
+              id="mobile"
+              name="mobile"
+              placeholder="Enter mobile number"
+              required
+              autocomplete="tel-national"
+              inputmode="tel"
+            >
+
+          </div>
+
+          <label for="email">Email address *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+          >
+
+          <button class="btn btn-primary full-btn" id="sendBtn" type="submit">
+            Preview dashboard <span>→</span>
+          </button>
+        </form>
+        <p class="privacy-note">Frontend preview. Use sample details.</p>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

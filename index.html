@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0e6b3a">
+  <title>Karmala Agro Export | Freshness Across Borders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="navbar">
+    <a class="brand" href="index.html"><img src="assets/karmala-logo.jpeg" alt="Karmala Agro logo"><span>KARMALA <b>AGRO EXPORT</b></span></a>
+    <div class="nav-links"><a href="#about">Our story</a><a href="#quality">Quality</a><a href="#contact">Contact</a><a class="nav-login" href="auth.html">Preview sign-in <span>↗</span></a></div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ROOTED IN INDIA · REACHING THE WORLD</div>
+        <h1>Fresh from our farms.<br><span>Ready for the world.</span></h1>
+        <p class="hero-text">Connecting growers and global buyers with carefully handled produce, dependable communication, and a quality-first mindset.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="auth.html?mode=signup">Join our network <span>→</span></a><a class="btn btn-glass" href="#contact">Request an export quote</a></div>
+        <div class="trust-row"><div class="trust-avatars"><span>F</span><span>V</span><span>🌱</span></div><p><b>Growers meet buyers</b><br><small>One connected agro network</small></p></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1000&q=85" alt="Fresh yellow bananas"></div>
+        <div class="floating-card card-top"><span class="mini-icon">✳</span><div><b>Freshness first</b><small>Care at every step</small></div></div>
+        <div class="floating-card card-bottom"><span class="mini-icon green">↗</span><div><b>Local roots</b><small>Global ambition</small></div></div>
+        <div class="hero-stamp"><img src="assets/karmala-logo.jpeg" alt=""><span>GROWN WITH CARE</span></div>
+      </div>
+    </section>
+
+    <section class="ticker"><span>FARMER PARTNERSHIPS</span><i>✳</i><span>QUALITY-FOCUSED SOURCING</span><i>✳</i><span>GLOBAL BUYER CONNECTIONS</span><i>✳</i><span>INDIAN AGRICULTURE</span></section>
+
+    <section class="section intro" id="about">
+      <div><div class="eyebrow">WHO WE ARE</div><h2>Good produce deserves<br><span>great connections.</span></h2></div>
+      <p>Karmala Agro Export Company is building a bridge between agricultural producers and business buyers. Our digital platform helps farmers share availability and vendors start conversations about sourcing and bulk requirements.</p>
+    </section>
+
+    <section class="role-grid" id="quality">
+      <a class="role-card farmer-card" href="auth.html?mode=signup&role=farmer"><div class="role-symbol">♧</div><span class="role-tag">FOR GROWERS</span><h3>Grow with<br>confidence.</h3><p>Create a farmer account and prepare to share your produce details with our network.</p><span class="card-link">Join as a farmer <b>↗</b></span><div class="leaf-decoration">❧</div></a>
+      <a class="role-card vendor-card" href="auth.html?mode=signup&role=vendor"><div class="role-symbol">↗</div><span class="role-tag">FOR BUYERS & VENDORS</span><h3>Source smarter.<br>Build partnerships.</h3><p>Join as a business vendor to discuss volume, destination, and sourcing requirements.</p><span class="card-link">Join as a vendor <b>↗</b></span><div class="circle-decoration"></div></a>
+    </section>
+
+    <section class="section steps">
+      <div class="eyebrow">A SIMPLE START</div><h2>From first hello to <span>new opportunities.</span></h2>
+      <div class="steps-grid"><article><span>01</span><h3>Explore your workspace</h3><p>Choose Farmer or Business Vendor to preview your workspace.</p></article><article><span>02</span><h3>Connect with us</h3><p>Share your sourcing needs or produce availability.</p></article><article><span>03</span><h3>Start a conversation</h3><p>Our platform is the first step toward a business connection.</p></article></div>
+    </section>
+
+    <section class="contact-band" id="contact"><div><div class="eyebrow light">LET'S TALK BUSINESS</div><h2>Have a requirement?<br><span>Let's start a conversation.</span></h2></div>
+      <form id="inquiryForm" class="inquiry-form"><input id="inqName" placeholder="Your name" required><input id="inqEmail" type="email" placeholder="Email address" required><input id="inqCountry" placeholder="Destination country" required><input id="inqQuantity" placeholder="Quantity (e.g. 1 container)" required><textarea id="inqMessage" placeholder="Tell us what you need (optional)"></textarea><button class="btn btn-light" type="submit">Preview inquiry <span>→</span></button><p id="inquiryStatus" class="form-status" role="status"></p></form>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><img src="assets/karmala-logo.jpeg" alt=""><span>KARMALA <b>AGRO EXPORT</b></span></a><p>Rooted in agriculture. Growing through connections.</p><span>© <span id="year"></span> Karmala Agro Export Company</span></footer>
+  <script src="home.js"></script>
+</body>
+</html>
